@@ -20,6 +20,7 @@ classifiers = [
 [project.urls]
 Homepage = "https://github.com/Aidan-McNay/forj"
 Issues = "https://github.com/Aidan-McNay/forj/issues"
+Documentation = "https://forj-python.readthedocs.io"
 
 [tool.maturin.generate-ci.github]
 trusted-publishing = true

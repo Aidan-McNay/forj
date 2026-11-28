@@ -9,6 +9,8 @@
 //! their reference-based Rust counterparts. This quickly becomes the
 //! dominant factor in runtime; if speed/space usage becomes a concern,
 //! native Rust applications should be considered instead.
+//!
+//! See the [Python documentation](https://forj-python.readthedocs.io/) for usage
 
 mod define;
 mod error;
@@ -31,17 +33,17 @@ pub mod forj_python {
     #[pymodule_export]
     pub use super::lex;
     #[pymodule_export]
+    pub use super::{define_empty, define_text, Define};
+    #[pymodule_export]
+    pub use super::{parse, parse_from_preprocess, ParserResult};
+    #[pymodule_export]
+    pub use super::{
+        preprocess, preprocess_from_lex, PreprocessorError, PreprocessorResult,
+    };
+    #[pymodule_export]
     pub use super::{
         Bytes, Expectation, Node, NodeIterator, Report, ReportKind, Span,
         SpannedToken, Token, VerboseError,
-    };
-    #[pymodule_export]
-    pub use super::{Define, define_empty, define_text};
-    #[pymodule_export]
-    pub use super::{ParserResult, parse, parse_from_preprocess};
-    #[pymodule_export]
-    pub use super::{
-        PreprocessorError, PreprocessorResult, preprocess, preprocess_from_lex,
     };
 }
 

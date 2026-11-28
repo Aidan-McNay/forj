@@ -4,7 +4,7 @@
    contain the root `toctree` directive.
 
 Python Bindings for Forj
-==========================
+==========================================================================
 
 To increase usability, `Forj <https://github.com/Aidan-McNay/forj>`_ provides
 Python bindings to a limited subset of its functionality through the
@@ -28,6 +28,7 @@ native Rust applications should be considered instead.
    :maxdepth: 2
    :caption: Overview
 
+   installation.rst
    parsing.rst
    reports.rst
 
